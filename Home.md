@@ -2,10 +2,10 @@ Welcome to the JDP-1903-04 wiki!
 
 1. W projekcie używamy **LAMBOKA**
 
-2. Przy tworzneiu encji dodajemy adnotacje zależności nad polami, np_
-     _* @OneToOne(cascade = CascadeType = ALL, fetch = FetchType = EAGER)_
-     _* @JoinColumn(name = "user_id")_
-     _* private User user;  
+2. Przy tworzneiu encji dodajemy adnotacje zależności nad polami, np
+     * @OneToOne(cascade = CascadeType = ALL, fetch = FetchType = EAGER)
+     * @JoinColumn(name = "user_id")
+     * private User user;  
 
 3. Porady dotyczące nazewnictwa:
     * Nazwa encji z w *liczbie pojedynczej* ( w artykule wyjaśnienie, w skrócie niektore nazwy mają 
