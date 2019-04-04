@@ -6,6 +6,7 @@ _2. Przy tworzneiu encji dodajemy adnotacje zależności nad polami, np_
      _* @OneToOne(cascade = CascadeType = ALL, fetch = FetchType = EAGER)_
      _* @JoinColumn(name = "user_id")_
      _* private User user;_  - **jeszcze nie dogadane**
+
 3. Porady dotyczące nazewnictwa:
     * Nazwa encji z w *liczbie pojedynczej* ( w artykule wyjaśnienie, w skrócie niektore nazwy mają 
        ciezką liczbe mnogą, albo w tabeli może byc tylko jedna pozycja )
