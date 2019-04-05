@@ -14,7 +14,7 @@ Welcome to the JDP-1903-04 wiki!
     * Klucz główny nazywamy poprostu *id*
     * Klucze obce nazywamy *nazwa_id
 
-4. W domain dodajmy nowe katalogi według wzoru: **orders, products, groups, users, carts **
+4. W domain dodajmy nowe katalogi według wzoru: **orders, products, groups, users, carts**
 
 
 
