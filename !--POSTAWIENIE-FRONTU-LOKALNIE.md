@@ -5,7 +5,7 @@
 51. Jak juz jestesmy w katalogu projektu frontu(LOKALNIE!) to wpisujemy:
        *  **npm install**
 52. Po instalacji wpisujemy
-       * **npm run**
+       * **npm start**
 
 To wszystko, teraz mozemy przegladać nasz front pod adresem:  **http://localhost:3000**
 
