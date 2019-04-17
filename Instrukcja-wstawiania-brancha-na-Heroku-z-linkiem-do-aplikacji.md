@@ -14,6 +14,6 @@ Hasło do Heroku: ecommercee_2019
 
 **polecenia odpowiednie dla dodawania zmian i commitowania**
 
-na koniec wpisujemy polecenie **git push heroku JDP190304-34-Deploy_Heroku:master"**
+na koniec wpisujemy polecenie **git push heroku JDP190304-34-Deploy_Heroku:master**
 
 
